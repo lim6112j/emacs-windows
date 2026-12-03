@@ -457,6 +457,7 @@
                      (globalOn . :json-false))))))  ;; disable stan
 	(add-to-list 'eglot-server-programs '(nix-mode . ("rnix-lsp")))
 	(add-to-list 'eglot-server-programs '(kotlin-ts-mode "/usr/local/bin/kotlin-language-server"))
+	(add-to-list 'eglot-server-programs '(erlang-mode "als"))
 	;; (add-to-list 'eglot-server-programs
   ;;                      '(rust-mode . ("rust-analyzer" :initializationOptions
   ;;                                    ( :procMacro (:enable t)
@@ -507,6 +508,7 @@
 	(scala-mode . eglot-ensure)
 	(dart-mode . eglot-ensure)
 	(dart-mode . company-mode)
+	(erlang-mode . eglot-ensure)
 	(purescript-mode . eglot-ensure)
   (eglot-managed-mode
    . (lambda () (setq eldoc-documentation-function

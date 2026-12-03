@@ -69,7 +69,7 @@
   ;; errors out when treemacs is loaded without it, so only enable it when
   ;; nerd-icons is actually available
   (when (require 'nerd-icons nil t)
-    (setq doom-themes-treemacs-theme "doom-atom") ; use "doom-colors" for less minimal icon theme
+    (setq doom-themes-treemacs-theme "doom-zenburn") ; use "doom-colors" for less minimal icon theme
     (doom-themes-treemacs-config))
   ;; Corrects (and improves) org-mode's native fontification.
   (doom-themes-org-config))
